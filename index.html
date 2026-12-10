@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Promos verano 2027</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="claude:search" content="Galería para ver desde el celular con los videos y flyers de las promos de verano 2027 de Grupo BEO. Se tocan los videos para reproducirlos con sonido y todo se recorre como una lista hacia abajo. Fondo oscuro, videos verticales uno debajo del otro, primero las promos, después los videos de diferenciales y al final los flyers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Una sola columna para celular: todo en lista, de arriba hacia abajo. En pantallas anchas, grilla. Tema único nocturno. */
+  --noche:#101016; --tarjeta:#1a1a22; --papel:#FAF8F5; --gris:#a3a1ab; --linea:#2b2b36; --acento:#F2D9A8;
+  --display:'Montserrat',-apple-system,'Helvetica Neue',Arial,sans-serif;
+  --body:'Montserrat',-apple-system,'Helvetica Neue',Arial,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--noche);color:var(--papel);font-family:var(--body);font-size:16px;line-height:1.45;-webkit-font-smoothing:antialiased}
+header{padding:28px 20px 6px;max-width:1100px;margin:0 auto}
+h1{font-family:var(--display);font-weight:800;font-size:28px;line-height:1.1;margin:0 0 8px;text-wrap:balance}
+header p{margin:0;color:var(--gris);font-size:15px;max-width:60ch}
+nav{display:flex;gap:8px;flex-wrap:wrap;padding:16px 20px 4px;max-width:1100px;margin:0 auto}
+nav a{color:var(--papel);text-decoration:none;font-size:13px;font-weight:600;border:1px solid var(--linea);border-radius:99px;padding:8px 14px;background:var(--tarjeta)}
+nav a:focus-visible,button:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+section{padding:26px 0 6px;max-width:1100px;margin:0 auto}
+.cab{padding:0 20px 12px}
+.paso{font-size:12px;font-weight:800;letter-spacing:.18em;color:var(--acento);text-transform:uppercase}
+h2{font-family:var(--display);font-weight:800;font-size:21px;line-height:1.15;margin:4px 0 4px;text-wrap:balance}
+.cab p{margin:0;color:var(--gris);font-size:14px}
+.fila{display:grid;grid-template-columns:1fr;gap:26px;padding:4px 20px 14px}
+.item{min-width:0;margin:0;width:100%;max-width:440px;justify-self:center}
+.marco{position:relative;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:#000}
+.marco video{width:100%;height:100%;object-fit:cover;display:block;background:#000}
+.play{position:absolute;inset:0;border:0;background:linear-gradient(0deg,rgba(0,0,0,.45),rgba(0,0,0,0) 45%);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.play span{width:72px;height:72px;border-radius:50%;background:rgba(250,248,245,.94);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 24px rgba(0,0,0,.45)}
+.play svg{width:28px;height:28px;margin-left:5px;fill:#101016}
+.marco.on .play{display:none}
+figcaption{padding:10px 2px 0}
+figcaption b{display:block;font-size:15px;font-weight:600;line-height:1.25}
+figcaption span{display:block;color:var(--gris);font-size:13px}
+.fly img{display:block;width:100%;height:auto;border-radius:12px;background:var(--tarjeta)}
+footer{padding:26px 20px 44px;color:var(--gris);font-size:13px;max-width:1100px;margin:0 auto;border-top:1px solid var(--linea);margin-top:20px}
+@media (min-width:760px){h1{font-size:36px}.fila{grid-template-columns:repeat(auto-fill,minmax(250px,1fr));align-items:start}.item{max-width:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Promos verano 2027</h1>
+  <p>Tocá un video para verlo con sonido. Está todo en una sola lista, de arriba hacia abajo.</p>
+</header>
+<nav aria-label="Secciones">
+  <a href="#party">Party $125.000</a>
+  <a href="#viernes-domingos">XV y bodas</a>
+  <a href="#diferentes">Por qué somos diferentes</a>
+  <a href="#flyers">Flyers</a>
+</nav>
+
+<section id="party">
+  <div class="cab"><div class="paso">Promo 1</div><h2>Party · $125.000 por persona</h2><p>Martes a viernes y domingos, de enero a abril, desde 50 invitados.</p></div>
+  <div class="fila">
+    <figure class="item"><div class="marco"><video src="v/party-altos.mp4" poster="v/party-altos.jpg" preload="metadata" playsinline></video><button class="play" aria-label="Reproducir Party en Altos de Olivos"><span><svg viewBox="0 0 24 24"><path d="M6 3.5v17l14-8.5z"/></svg></span></button></div><figcaption><b>Party en Altos de Olivos</b><span>30 s</span></figcaption></figure>
+    <figure class="item"><div class="marco"><video src="v/party-circulo.mp4" poster="v/party-circulo.jpg" preload="metadata" playsinline></video><button class="play" aria-label="Reproducir Party en Círculo Olivos"><span><svg viewBox="0 0 24 24"><path d="M6 3.5v17l14-8.5z"/></svg></span></button></div><figcaption><b>Party en Círculo Olivos</b><span>30 s</span></figcaption></figure>
+  </div>
+</section>
+
+<section id="viernes-domingos">
+  <div class="cab"><div class="paso">Promo 2</div><h2>XV y bodas · viernes y domingos</h2><p>La alternativa para quien no consigue sábado: la misma fiesta completa.</p></div>
+  <div class="fila">
+    <figure class="item"><div class="marco"><video src="v/xv-altos.mp4" poster="v/xv-altos.jpg" preload="metadata" playsinline></video><button class="play" aria-label="Reproducir Tus XV, viernes o domingo"><span><svg viewBox="0 0 24 24"><path d="M6 3.5v17l14-8.5z"/></svg></span></button></div><figcaption><b>Tus XV, viernes o domingo</b><span>Altos de Olivos · 30 s</span></figcaption></figure>
+    <figure class="item"><div class="marco"><video src="v/boda-altos.mp4" poster="v/boda-altos.jpg" preload="metadata" playsinline></video><button class="play" aria-label="Reproducir Tu boda, viernes o domingo, Altos de Olivos"><span><svg viewBox="0 0 24 24"><path d="M6 3.5v17l14-8.5z"/></svg></span></button></div><figcaption><b>Tu boda, viernes o domingo</b><span>Altos de Olivos · 28 s</span></figcaption></figure>
+    <figure class="item"><div class="marco"><video src="v/boda-circulo-1.mp4" poster="v/boda-circulo-1.jpg" preload="metadata" playsinline></video><button class="play" aria-label="Reproducir Tu boda, viernes o domingo, Círculo Olivos"><span><svg viewBox="0 0 24 24"><path d="M6 3.5v17l14-8.5z"/></svg></span></button></div><figcaption><b>Tu boda, viernes o domingo</b><span>Círculo Olivos · 30 s</span></figcaption></figure>
+    <figure class="item"><div class="marco"><video src="v/boda-circulo-2.mp4" poster="v/boda-circulo-2.jpg" preload="metadata" playsinline></video><button class="play" aria-label="Reproducir Viernes y domingos también enamoran"><span><svg viewBox="0 0 24 24"><path d="M6 3.5v17l14-8.5z"/></svg></span></button></div><figcaption><b>Viernes y domingos también enamoran</b><span>Círculo Olivos · 30 s</span></figcaption></figure>
+  </div>
+</section>
+
+<section id="diferentes">
+  <div class="cab"><div class="paso">Institucional</div><h2>Por qué somos diferentes</h2><p>Los diferenciales de Grupo BEO frente a otros salones.</p></div>
+  <div class="fila">
+    <figure class="item"><div class="marco"><video src="v/por-que-elegirnos.mp4" poster="v/por-que-elegirnos.jpg" preload="metadata" playsinline></video><button class="play" aria-label="Reproducir Por qué elegirnos"><span><svg viewBox="0 0 24 24"><path d="M6 3.5v17l14-8.5z"/></svg></span></button></div><figcaption><b>Por qué elegirnos</b><span>44 s</span></figcaption></figure>
+    <figure class="item"><div class="marco"><video src="v/que-nos-hace-diferentes.mp4" poster="v/que-nos-hace-diferentes.jpg" preload="metadata" playsinline></video><button class="play" aria-label="Reproducir Qué nos hace diferentes"><span><svg viewBox="0 0 24 24"><path d="M6 3.5v17l14-8.5z"/></svg></span></button></div><figcaption><b>¿Qué nos hace diferentes?</b><span>44 s</span></figcaption></figure>
+  </div>
+</section>
+
+<section id="flyers">
+  <div class="cab"><div class="paso">Flyers</div><h2>Party · $125.000</h2><p>Feed e historia de cada salón.</p></div>
+  <div class="fila fly">
+    <figure class="item"><img src="f/party-altos-feed.jpg" alt="Flyer Party Altos de Olivos, feed" loading="lazy"><figcaption><span>Altos de Olivos · feed</span></figcaption></figure>
+    <figure class="item"><img src="f/party-altos-historia.jpg" alt="Flyer Party Altos de Olivos, historia" loading="lazy"><figcaption><span>Altos de Olivos · historia</span></figcaption></figure>
+    <figure class="item"><img src="f/party-circulo-feed.jpg" alt="Flyer Party Círculo Olivos, feed" loading="lazy"><figcaption><span>Círculo Olivos · feed</span></figcaption></figure>
+    <figure class="item"><img src="f/party-circulo-historia.jpg" alt="Flyer Party Círculo Olivos, historia" loading="lazy"><figcaption><span>Círculo Olivos · historia</span></figcaption></figure>
+  </div>
+  <div class="cab" style="padding-top:18px"><h2>XV y bodas · viernes y domingos</h2><p>XV en Altos de Olivos y bodas en Círculo Olivos.</p></div>
+  <div class="fila fly">
+    <figure class="item"><img src="f/as2-feed.jpg" alt="Flyer XV Altos de Olivos, viernes o domingo, feed" loading="lazy"><figcaption><span>XV Altos · feed</span></figcaption></figure>
+    <figure class="item"><img src="f/as2-historia.jpg" alt="Flyer XV Altos de Olivos, viernes o domingo, historia" loading="lazy"><figcaption><span>XV Altos · historia</span></figcaption></figure>
+    <figure class="item"><img src="f/as4-feed.jpg" alt="Segundo flyer XV Altos de Olivos, feed" loading="lazy"><figcaption><span>XV Altos 2 · feed</span></figcaption></figure>
+    <figure class="item"><img src="f/as4-historia.jpg" alt="Segundo flyer XV Altos de Olivos, historia" loading="lazy"><figcaption><span>XV Altos 2 · historia</span></figcaption></figure>
+    <figure class="item"><img src="f/cs2-feed.jpg" alt="Flyer bodas Círculo Olivos, viernes y domingos, feed" loading="lazy"><figcaption><span>Bodas Círculo · feed</span></figcaption></figure>
+    <figure class="item"><img src="f/cs2-historia.jpg" alt="Flyer bodas Círculo Olivos, viernes y domingos, historia" loading="lazy"><figcaption><span>Bodas Círculo · historia</span></figcaption></figure>
+    <figure class="item"><img src="f/cs4-feed.jpg" alt="Segundo flyer bodas Círculo Olivos, feed" loading="lazy"><figcaption><span>Bodas Círculo 2 · feed</span></figcaption></figure>
+    <figure class="item"><img src="f/cs4-historia.jpg" alt="Segundo flyer bodas Círculo Olivos, historia" loading="lazy"><figcaption><span>Bodas Círculo 2 · historia</span></figcaption></figure>
+  </div>
+</section>
+
+<footer>Grupo BEO · Altos de Olivos · Círculo Olivos · diciembre 2026</footer>
+
+<script>
+(function(){
+  var vids=[].slice.call(document.querySelectorAll('video'));
+  function parar(menos){vids.forEach(function(v){if(v!==menos&&!v.paused)v.pause();});}
+  vids.forEach(function(v){
+    var marco=v.parentNode, b=marco.querySelector('.play');
+    b.addEventListener('click',function(){
+      parar(v); v.muted=false; v.volume=1; v.controls=true; marco.classList.add('on');
+      var p=v.play(); if(p&&p.catch)p.catch(function(){marco.classList.remove('on');v.controls=false;});
+    });
+    v.addEventListener('play',function(){parar(v);});
+    v.addEventListener('ended',function(){v.controls=false;marco.classList.remove('on');v.load();});
+  });
+  // al tocar la página por primera vez, empieza a cargar el primer video para que arranque al instante
+  var listo=false;
+  window.addEventListener('touchstart',function(){if(listo)return;listo=true;if(vids[0])vids[0].preload='auto';},{passive:true,once:true});
+})();
+</script>
+</body>
+</html>
